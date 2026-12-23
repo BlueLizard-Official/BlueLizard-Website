@@ -5,7 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
-const navItems = [["Home", "/"], ["Blueprints", "/#blueprint"], ["Features", "/features"], ["MCP", "/mcp"], ["Pricing", "/pricing"], ["Roadmap", "/roadmap"]] as const;
+const navItems = [["Product", "/#blueprint"], ["How it works", "/#how-it-works"], ["Roadmap", "/roadmap"], ["About", "/#about"]] as const;
 
 function currentFor(pathname: string, href: string) {
   if (href.startsWith("/#")) return undefined;
@@ -27,7 +27,7 @@ export function SiteHeader() {
       <button className="mobile-menu-button" type="button" aria-expanded={open} aria-controls="mobile-navigation" aria-label={open ? "Close navigation menu" : "Open navigation menu"} onClick={() => setOpen((current) => !current)}><span className="menu-icon" aria-hidden="true" /></button>
     </div>
     {open ? <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
-      {[...navItems, ["About", "/about"] as const, ["Contact", "/contact"] as const].map(([label, href]) => <Link href={href} key={href} onClick={close} aria-current={currentFor(pathname, href)}>{label}</Link>)}
+        {[...navItems, ["Contact", "/contact"] as const].map(([label, href]) => <Link href={href} key={href} onClick={close} aria-current={currentFor(pathname, href)}>{label}</Link>)}
       <Link className="button-primary" href="/waitlist" onClick={close}>Join Waitlist</Link>
     </nav> : null}
   </header>;
