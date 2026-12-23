@@ -21,7 +21,6 @@ export function SiteHeader() {
       <Link className="wordmark" href="/" aria-label="BlueLizard home" onClick={close}><Image className="wordmark-logo" src="/logo.png" alt="" width={36} height={36} priority /><span>BlueLizard</span></Link>
       <nav className="desktop-nav" aria-label="Primary navigation">
         {navItems.map(([label, href]) => <Link className="nav-link" href={href} key={href} aria-current={currentFor(pathname, href)}>{label}</Link>)}
-        <Link className="nav-link" href="/about" aria-current={pathname === "/about" ? "page" : undefined}>About</Link>
         <Link className="button-primary header-cta" href="/waitlist">Join Waitlist</Link>
       </nav>
       <button className="mobile-menu-button" type="button" aria-expanded={open} aria-controls="mobile-navigation" aria-label={open ? "Close navigation menu" : "Open navigation menu"} onClick={() => setOpen((current) => !current)}><span className="menu-icon" aria-hidden="true" /></button>
