@@ -5,7 +5,7 @@ import { CurrentYear } from "./current-year";
 
 export function SiteFooter() {
   return <footer className="site-footer"><div className="container"><div className="footer-grid">
-    <div className="footer-brand"><Link className="wordmark" href="/"><Image className="wordmark-logo" src="/logo.png" alt="" width={36} height={36} /><span>BlueLizard</span></Link><p>Visual blueprints for backend systems.</p></div>
+    <div className="footer-brand"><Link className="wordmark" href="/"><Image className="wordmark-logo" src="/blue-lizard-wordmark.png" alt="BlueLizard" width={142} height={44} /><span className="footer-tagline">Visual blueprints for backend systems.</span></Link><p>Visual blueprints for backend systems.</p></div>
     <div className="footer-column"><h2>Product</h2><div className="footer-links"><Link href="/#blueprint">Blueprints</Link><Link href="/#features">Capabilities</Link><Link href="/mcp">AI and MCP</Link><Link href="/roadmap">Roadmap</Link></div></div>
     <div className="footer-column"><h2>Project</h2><div className="footer-links"><Link href="/#about">Founders</Link><Link href="/contact">Contact</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div></div>
     <div className="footer-column"><h2>Reach out</h2><div className="footer-links"><Link href="/waitlist">Join the waitlist</Link><a href="mailto:contact@bluelizard.sbs">contact@bluelizard.sbs</a><a href={PHONE_HREF}>{PHONE_DISPLAY}</a><span>MVP launching soon</span></div></div>
